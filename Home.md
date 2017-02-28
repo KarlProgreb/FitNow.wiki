@@ -25,4 +25,4 @@ Kert Koplus - tegelenud kavade otsimise, uurimisega.
 - üksteist toetav ja respekteeriv meeskonnatöö
 - õpime tehtud vigadest, et parandada töö kvaliteeti
 
-FitNow projekt on arenenud
+FitNow projekt on arenenud, kõik on oma panuse andnud.
