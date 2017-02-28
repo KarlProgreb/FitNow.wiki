@@ -12,4 +12,4 @@ Keskkonnanõuded:
 - kasutaja nõustub/ei nõustu veebilehel küpsiste kasutamisega
 
 Mittefunktsionaalsed nõuded:
-- veebileht peab laadima alla 0.5 sekundi
+- veebileht peab kuni 15 samaaegse kasutajaga hoidma reageerimiskiirust alla 0.5ms
