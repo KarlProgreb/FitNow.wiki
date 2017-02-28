@@ -4,3 +4,12 @@ Kasutaja paneb paika enda treeningu eesmärgid, kas ta soovib kasvatada lihast, 
 Funktsionaalsed nõuded:
 - kasutaja saab sisestada enda andmeid
 - vastavalt andmetele genereeritakse spetsiaalne toitumiskava
+
+Ärinõuded:
+- kasutaja sisestab soovitud vanuse, süsteem võtab sisestatud vanuse arvesse lähtudes konkreetsest vanusevahemikust
+
+Keskkonnanõuded:
+- kasutaja nõustub/ei nõustu veebilehel küpsiste kasutamisega
+
+Mittefunktsionaalsed nõuded:
+- veebileht peab laadima alla 0.5 sekundi
