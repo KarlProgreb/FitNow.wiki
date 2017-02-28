@@ -14,10 +14,9 @@ Keskkonnanõuded:
 Mittefunktsionaalsed nõuded:
 - veebileht peab kuni 15 samaaegse kasutajaga hoidma reageerimiskiirust alla 0.3ms
 
-Karl Hanso - tegelenud veebilehe kujundusega
-
-Karl Johannes Artma - tegelenud javascriptis valemi väljatöötamisega
-Kert Koplus - tegelenud kavade otsimise, uurimisega
+Karl Hanso - tegelenud veebilehe kujundusega;
+Karl Johannes Artma - tegelenud javascriptis valemi väljatöötamisega;
+Kert Koplus - tegelenud kavade otsimise, uurimisega.
 
 5 põhimõtet: 
 - iga nädal saaksime suure sammu edasi liigutud
