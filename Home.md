@@ -13,3 +13,16 @@ Keskkonnanõuded:
 
 Mittefunktsionaalsed nõuded:
 - veebileht peab kuni 15 samaaegse kasutajaga hoidma reageerimiskiirust alla 0.3ms
+
+Karl Hanso - tegelenud veebilehe kujundusega
+Karl Johannes Artma - tegelenud javascriptis valemi väljatöötamisega
+Kert Koplus - tegelenud kavade otsimise, uurimisega
+
+5 põhimõtet: 
+- iga nädal saaksime suure sammu edasi liigutud
+- järgime, et kõik liikmed saaksid anda oma võrdväärse panuse
+- oleksime iteratsioonide koostamisel graafikus
+- üksteist toetav ja respekteeriv meeskonnatöö
+- õpime tehtud vigadest, et parandada töö kvaliteeti
+
+FitNow projekt on arenenud
